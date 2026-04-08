@@ -1,0 +1,46 @@
+baseURL = 'https://liujkek22.github.io/'
+languageCode = 'zh-cn'
+title = 'MyTechLab | 嵌入式与系统架构'
+theme = 'PaperMod'
+
+[params]
+   googleAnalytics = "" # 显式给个空值，防止模板查找报错
+  env = "production"
+  # 开启首页的 Dashboard 模式
+  [params.profileMode]
+    enabled = true
+    title = "Hello, I'm a System Software Engineer"
+    subtitle = "Focus on Embedded Systems, Linux Kernel & Network Protocols. 💻"
+    imageUrl = "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" # 替换为你的头像链接
+    imageWidth = 120
+    imageHeight = 120
+    [[params.profileMode.buttons]]
+      name = "查看项目 (Projects)"
+      url = "/projects"
+    [[params.profileMode.buttons]]
+      name = "技术笔记 (Knowledge)"
+      url = "/categories"
+
+[menu]
+  # 顶栏导航菜单
+  [[menu.main]]
+    identifier = "categories"
+    name = "分类"
+    url = "/categories/"
+    weight = 10
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 20
+  [[menu.main]]
+    identifier = "projects"
+    name = "实战项目"
+    url = "/projects/"
+    weight = 30
+  [[menu.main]]
+    identifier = "about"
+    name = "关于我"
+    url = "/about/"
+    weight = 40
+  
